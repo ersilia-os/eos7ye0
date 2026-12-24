@@ -1,0 +1,187 @@
+{
+  "eos_id": "eos7ye0",
+  "slug": "chemfh",
+  "task": "Annotation",
+  "subtask": "Property calculation or prediction",
+  "ml_task": "classification",
+  "status": "extracted",
+  "caveat": "7 outputs come from one multi-task Chemprop model; the other 10 are published substructure rules. The checkpoint gives 249,736 training rows, from a table that was not found. The 7 stored datasets hold 823,391 rows, so the model was trained on fewer rows than are stored.",
+  "licence_note": "ChemFH frequent-hitter datasets (Nucleic Acids Research 2024), held at the article's licence, CC BY-NC 4.0: not for commercial use. Licence values are copied from the October record and are under review.",
+  "label_origin": "measured",
+  "negatives": "measured",
+  "training_subset": "superset",
+  "n_trained": 249736,
+  "data_match": "exact",
+  "endpoints": [
+    {
+      "name": "colloidal_aggregator",
+      "status": "extracted",
+      "file": "data/colloidal_aggregator.csv",
+      "n_rows": 51952,
+      "n_positives": 16820,
+      "label_type": "binary",
+      "n_excluded": 0,
+      "n_dropped": 0,
+      "n_unparseable_smiles": 0,
+      "source": "https://github.com/ersilia-os/eos7ye0/blob/31c10ce87ef9443350ff032e7d5b0c830dbb6c6c/model/framework/code/ChemFH/ChemFH_dataset/Aggregators.csv",
+      "data_license": "CC-BY-NC-4.0",
+      "data_license_source": "https://doi.org/10.1093/nar/gkae424",
+      "data_license_basis": "paper-license"
+    },
+    {
+      "name": "fluc_inhibitor",
+      "status": "extracted",
+      "file": "data/fluc_inhibitor.csv",
+      "n_rows": 133452,
+      "n_positives": 12092,
+      "label_type": "binary",
+      "n_excluded": 0,
+      "n_dropped": 0,
+      "n_unparseable_smiles": 0,
+      "source": "https://github.com/ersilia-os/eos7ye0/blob/31c10ce87ef9443350ff032e7d5b0c830dbb6c6c/model/framework/code/ChemFH/ChemFH_dataset/FLuc_inhibitors.csv",
+      "data_license": "CC-BY-NC-4.0",
+      "data_license_source": "https://doi.org/10.1093/nar/gkae424",
+      "data_license_basis": "paper-license"
+    },
+    {
+      "name": "blue_fluorescence",
+      "status": "extracted",
+      "file": "data/blue_fluorescence.csv",
+      "n_rows": 43597,
+      "n_positives": 4871,
+      "label_type": "binary",
+      "n_excluded": 0,
+      "n_dropped": 0,
+      "n_unparseable_smiles": 0,
+      "source": "https://github.com/ersilia-os/eos7ye0/blob/31c10ce87ef9443350ff032e7d5b0c830dbb6c6c/model/framework/code/ChemFH/ChemFH_dataset/Blue_fluorescence.csv",
+      "data_license": "CC-BY-NC-4.0",
+      "data_license_source": "https://doi.org/10.1093/nar/gkae424",
+      "data_license_basis": "paper-license"
+    },
+    {
+      "name": "green_fluorescence",
+      "status": "extracted",
+      "file": "data/green_fluorescence.csv",
+      "n_rows": 47288,
+      "n_positives": 8441,
+      "label_type": "binary",
+      "n_excluded": 0,
+      "n_dropped": 0,
+      "n_unparseable_smiles": 0,
+      "source": "https://github.com/ersilia-os/eos7ye0/blob/31c10ce87ef9443350ff032e7d5b0c830dbb6c6c/model/framework/code/ChemFH/ChemFH_dataset/Green_fluorescence.csv",
+      "data_license": "CC-BY-NC-4.0",
+      "data_license_source": "https://doi.org/10.1093/nar/gkae424",
+      "data_license_basis": "paper-license"
+    },
+    {
+      "name": "reactive",
+      "status": "extracted",
+      "file": "data/reactive.csv",
+      "n_rows": 169761,
+      "n_positives": 6056,
+      "label_type": "binary",
+      "n_excluded": 0,
+      "n_dropped": 0,
+      "n_unparseable_smiles": 2,
+      "source": "https://github.com/ersilia-os/eos7ye0/blob/31c10ce87ef9443350ff032e7d5b0c830dbb6c6c/model/framework/code/ChemFH/ChemFH_dataset/Reactive_compounds.csv",
+      "data_license": "CC-BY-NC-4.0",
+      "data_license_source": "https://doi.org/10.1093/nar/gkae424",
+      "data_license_basis": "paper-license"
+    },
+    {
+      "name": "promiscuous",
+      "status": "extracted",
+      "file": "data/promiscuous.csv",
+      "n_rows": 373598,
+      "n_positives": 8089,
+      "label_type": "binary",
+      "n_excluded": 0,
+      "n_dropped": 0,
+      "n_unparseable_smiles": 128,
+      "source": "https://github.com/ersilia-os/eos7ye0/blob/31c10ce87ef9443350ff032e7d5b0c830dbb6c6c/model/framework/code/ChemFH/ChemFH_dataset/Promiscuous_compounds.csv",
+      "data_license": "CC-BY-NC-4.0",
+      "data_license_source": "https://doi.org/10.1093/nar/gkae424",
+      "data_license_basis": "paper-license"
+    },
+    {
+      "name": "other_assay_interference",
+      "status": "extracted",
+      "file": "data/other_assay_interference.csv",
+      "n_rows": 3743,
+      "n_positives": 1544,
+      "label_type": "binary",
+      "n_excluded": 0,
+      "n_dropped": 0,
+      "n_unparseable_smiles": 0,
+      "source": "https://github.com/ersilia-os/eos7ye0/blob/31c10ce87ef9443350ff032e7d5b0c830dbb6c6c/model/framework/code/ChemFH/ChemFH_dataset/Other_assay_interference.csv",
+      "data_license": "CC-BY-NC-4.0",
+      "data_license_source": "https://doi.org/10.1093/nar/gkae424",
+      "data_license_basis": "paper-license"
+    },
+    {
+      "name": "alarm_nmr_rule",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "published substructure alert rule set applied as a filter; nothing fitted. Handled as for eos2xeq and eos7dg4"
+    },
+    {
+      "name": "bms_rule",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "published substructure alert rule set applied as a filter; nothing fitted. Handled as for eos2xeq and eos7dg4"
+    },
+    {
+      "name": "chelator_rule",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "published substructure alert rule set applied as a filter; nothing fitted. Handled as for eos2xeq and eos7dg4"
+    },
+    {
+      "name": "gst_fhs_rule",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "published substructure alert rule set applied as a filter; nothing fitted. Handled as for eos2xeq and eos7dg4"
+    },
+    {
+      "name": "his_fhs_rule",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "published substructure alert rule set applied as a filter; nothing fitted. Handled as for eos2xeq and eos7dg4"
+    },
+    {
+      "name": "luciferace_inhibitor_rule",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "published substructure alert rule set applied as a filter; nothing fitted. Handled as for eos2xeq and eos7dg4"
+    },
+    {
+      "name": "ntd_rule",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "published substructure alert rule set applied as a filter; nothing fitted. Handled as for eos2xeq and eos7dg4"
+    },
+    {
+      "name": "pains_rule",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "published substructure alert rule set applied as a filter; nothing fitted. Handled as for eos2xeq and eos7dg4"
+    },
+    {
+      "name": "potential_electrophilic_rule",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "published substructure alert rule set applied as a filter; nothing fitted. Handled as for eos2xeq and eos7dg4"
+    },
+    {
+      "name": "lilly_medchem_rule",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "published substructure alert rule set applied as a filter; nothing fitted. Handled as for eos2xeq and eos7dg4"
+    }
+  ],
+  "migration": {
+    "from": "October 2026 collection record (README and tables)",
+    "collected": "October 2026",
+    "converted": "2026-12-23"
+  }
+}
